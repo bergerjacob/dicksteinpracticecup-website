@@ -1,5 +1,5 @@
 champions:
-  - current: true
+  - current: false
     name: Dennis Milosky
     season: Early 2026
     notes: In our first Half Yearly Championship, Dennis defeated Herbert Medina
@@ -8,3 +8,13 @@ champions:
       signifies ability to adapt to changing lane conditions much as the spork
       is able to adapt to changing food conditions. Way to go Dennis!
     image: /assets/images/players/1st-half-2026-champ.jpg
+  - current: true
+    name: Mark Lackey
+    season: Late 2026
+    notes: "It was a great battle today with Wes winning the #1 position, followed
+      by Paul D. in 2nd and Mark L. in 3rd. Mark defeated Paul 222-215 in the
+      first elimination game. Then Mark went on to beat Wes 249-171 for the 2nd
+      Half Championship. Congrats to Mark for taking home the coveted Spork- he
+      will now face off with Dennis for the 2026 Championship in a 3 game set,
+      sometime in January."
+    image: /assets/images/players/2nd-half-champ.jpg
